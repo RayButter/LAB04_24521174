@@ -1,0 +1,22 @@
+{
+  "repository": "https://github.com/niklashenning/hwd-1000-dataset",
+  "source_commit": "93b3ba9e45624ee557360229a42298eaa6b3a106",
+  "collected_at_utc": "2026-10-31T04:11:41.755434+00:00",
+  "catalog_sha256": "ea9a3819887f5b16eff22bb9f43124a62f543998cbd94fb3dc1fe16147494c13",
+  "source_images": 1000,
+  "unique_images": 1000,
+  "per_class": {
+    "0": 100,
+    "1": 100,
+    "2": 100,
+    "3": 100,
+    "4": 100,
+    "5": 100,
+    "6": 100,
+    "7": 100,
+    "8": 100,
+    "9": 100
+  },
+  "duplicates_removed": [],
+  "label_origin": "dataset.csv"
+}

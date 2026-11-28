@@ -1,0 +1,20 @@
+{
+  "reuse_from": "https://github.com/RayButter/DS012.R11.CNVN/tree/12a1e14ae345ad21df8b0822c7f608329a92f203/LAB02/B%C3%A0i%201/tai_nguyen_Bai1/data/web_digits/",
+  "upstream_repository": "https://github.com/niklashenning/hwd-1000-dataset",
+  "digits": [
+    0,
+    1
+  ],
+  "images": 200,
+  "train": 160,
+  "test": 40,
+  "split_policy": "Preserve LAB02 splits; no new crawl or random split.",
+  "label_mapping": {
+    "0": -1,
+    "1": 1
+  },
+  "training_image_size": [
+    512,
+    512
+  ]
+}
